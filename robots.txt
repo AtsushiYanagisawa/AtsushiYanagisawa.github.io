@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://AtsushiYanagisawa.github.io/al-folio/sitemap.xml
