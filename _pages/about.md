@@ -9,7 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-  　<p>Graduate School of Medicine</p>
+    <p>Graduate School of Medicine</p>
     <p>The University of Osaka</p>
     <p>Osaka, Japan</p>
 
